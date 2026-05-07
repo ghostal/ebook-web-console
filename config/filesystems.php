@@ -60,6 +60,11 @@ return [
             'report' => false,
         ],
 
+        's3-ebooks' => [
+            'driver' => 'scoped',
+            'disk' => 's3',
+            'prefix' => 'Ebooks/',
+        ],
     ],
 
     /*
